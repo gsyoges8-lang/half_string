@@ -1,0 +1,4 @@
+word=input()
+first=len(word)//2
+result=word[:first]
+print(result)
